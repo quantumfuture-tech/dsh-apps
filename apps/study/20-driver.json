@@ -3,10 +3,37 @@
   "title": "学习台",
   "port": "auto",
   "bindings": [
-    { "does": "name", "form": "text", "value": "学习台" },
-    { "does": "start", "form": "cmd", "argv": ["node", "study/server.mjs"], "cwd": "." },
-    { "does": "status", "form": "http", "url": "http://127.0.0.1:${port}/api/courses" },
-    { "does": "open", "form": "url", "value": "http://127.0.0.1:${port}/" },
-    { "does": "keep", "form": "paths", "value": ["study/var"] }
-  ]
+    {
+      "does": "name",
+      "form": "text",
+      "value": "学习台"
+    },
+    {
+      "does": "start",
+      "form": "cmd",
+      "argv": [
+        "node",
+        "study/server.mjs"
+      ],
+      "cwd": "."
+    },
+    {
+      "does": "status",
+      "form": "http",
+      "url": "http://127.0.0.1:${port}/api/courses"
+    },
+    {
+      "does": "open",
+      "form": "url",
+      "value": "http://127.0.0.1:${port}/"
+    },
+    {
+      "does": "keep",
+      "form": "paths",
+      "value": [
+        "study/var"
+      ]
+    }
+  ],
+  "home": "https://github.com/quantumfuture-tech/ts-study"
 }
